@@ -1,0 +1,104 @@
+Project requirements
+    1. Document structure and headings
+        - Use the correct HTML document structure.
+        - Give your webpage an appropriate title using the <title> tag.
+        - Use all heading tags from <h1> to <h6> wherever appropriate.
+        - Add meaningful HTML comments to explain different sections of your code.
+        - Use paragraph tags to describe the university, its history, vision, mission, and achievements.
+
+    2. Text formatting
+        Create a section called About Our University.
+        It must include:
+            - Bold text for important information.
+            - Italic text for quotations.
+            - Underlined text for important announcements.
+            - Big and small text to demonstrate different text sizes.
+            - Superscript and subscript to display scientific and mathematical expressions.
+            - Use <br> to create line breaks.
+            - Use <hr> to separate different sections.
+            - Use <pre> to display a properly formatted university timetable or contact information while preserving spaces and line breaks.
+            - Use <span> to highlight specific words or phrases within paragraphs.
+
+    3. Navigation and hyperlinks
+        Create a navigation section containing anchor tags that allow visitors to navigate to:
+            1. Home
+            2. About Us
+            3. Courses
+            4. Faculty
+            5. Admission
+            6. Contact Us
+        Also:
+            - Add an external link to another educational website.
+            - Add an email link using mailto:.
+            - Add a link that opens in a new tab.
+            - Add an image that acts as a clickable hyperlink.
+
+    4. Images and multimedia
+        - Add at least 3 images representing the university, campus, and students.
+        - Every image must have appropriate alternative text.
+        - Add a university introduction video using the <video> tag.
+        - The video must automatically play when the webpage loads.
+        - The video must continuously repeat.
+        - The video must remain muted.
+        - Use the appropriate video attributes.
+
+    5. Lists
+        Create a section called Our Academic Programs.
+        It must contain:
+            - An unordered list of at least 5 undergraduate courses.
+            - An ordered list of at least 5 admission steps.
+            - A nested list containing departments and their respective subjects.
+            - A description list explaining at least 5 important university-related terms.
+
+    6. Tables
+        Create a section called Course Information.
+        Design a table containing:
+            - Course ID
+            - Course Name
+            - Duration
+            - Eligibility
+            - Annual Fees
+            - Available Seats
+        Requirements:
+            - Minimum 6 rows of course information.
+            - Use <table>, <tr>, <th>, and <td> correctly.
+            - Use colspan to merge cells.
+            - Create a separate heading row.
+            - Add a final row showing the total number of available seats.
+            - Ensure your table has meaningful data.
+
+    7. Semantic HTML structure
+        Your entire website must be properly divided into semantic sections.
+        Use all of the following:
+            - <header> – University logo, name, and navigation.
+            - <main> – Main website content.
+            - <section> – Different website sections.
+            - <article> – Individual news articles or university announcements.
+            - <aside> – Important announcements, upcoming events, or additional information.
+            - <footer> – Contact details, copyright information, and social media links.
+            - <div> – Group related HTML elements.
+            - <span> – Highlight specific inline text.
+        Do not randomly use semantic tags. Each tag should have a meaningful purpose.
+
+    8. HTML Forms — Admission Registration
+        Create a complete admission registration form.
+        It must collect:
+            1. Student's full name.
+            2. Email address.
+            3. Phone number.
+            4. Date of birth.
+            5. Gender.
+            6. Residential address.
+            7. Course selection.
+            8. Previous academic qualification.
+            9. Percentage obtained.
+            10. Upload academic documents.
+            11. A checkbox confirming that the student agrees to the university's terms and conditions.
+            12. A submit button and reset button.
+        Additional requirements:
+            - Use appropriate input types.
+            - Use labels for form fields.
+            - Use required where necessary.
+            - Use placeholders wherever appropriate.
+            - Group related form fields logically.
+            - Use appropriate HTML attributes to improve form usability.
